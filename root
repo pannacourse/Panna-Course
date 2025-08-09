@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panna Course — Bimbingan Belajar Profesional</title>
+  <meta name="description" content="Panna Course - Program Spark, Grow, Booster, Mastery. Kelas offline & online. Pilihan bulanan, semester, tahunan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--navy:#04293A;--orange:#FF7A00;--muted:#6B7280}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    .container{max-width:1100px}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-30">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-md bg-[color:var(--navy)] flex items-center justify-center text-white font-bold">PC</div>
+        <div>
+          <h1 class="text-lg font-semibold text-[color:var(--navy)]">Panna Course</h1>
+          <p class="text-xs text-[color:var(--muted)]">Bimbingan Belajar Profesional — Online & Offline</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm text-[color:var(--navy)]">
+        <a href="#program" class="hover:underline">Program</a>
+        <a href="#paket" class="hover:underline">Paket & Harga</a>
+        <a href="#jadwal" class="hover:underline">Jadwal</a>
+        <a href="#sistem" class="hover:underline">Sistem</a>
+        <a href="#kontak" class="hover:underline">Kontak</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="#daftar" class="bg-[color:var(--orange)] text-white px-4 py-2 rounded-md text-sm shadow">Daftar Sekarang</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-[color:var(--navy)]">☰</button>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-6 py-10">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[color:var(--navy)]">Capai Potensi Terbaik Anda bersama <span class="text-[color:var(--orange)]">Panna Course</span></h2>
+        <p class="mt-4 text-gray-600">Program terstruktur untuk membangun fondasi, memperkuat kemampuan, dan memaksimalkan hasil ujian. Tersedia untuk SD — SMA dan persiapan UTBK. Pilih sistem belajar offline atau online sesuai kebutuhan.</p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#paket" class="bg-[color:var(--navy)] text-white px-5 py-3 rounded-md shadow">Lihat Paket</a>
+          <a href="#program" class="border border-[color:var(--navy)] text-[color:var(--navy)] px-5 py-3 rounded-md">Detail Program</a>
+        </div>
+
+        <div class="mt-8 bg-white p-4 rounded-lg shadow-sm">
+          <h3 class="font-semibold text-[color:var(--navy)]">Ketersediaan Sistem</h3>
+          <p class="text-sm text-gray-600 mt-1">Kami menyediakan dua mode pembelajaran: <strong>Offline (kelas fisik)</strong> dan <strong>Online (live & rekaman)</strong>.</p>
+          <div class="mt-3 flex gap-2">
+            <button id="modeOffline" class="px-3 py-2 border rounded bg-white text-[color:var(--navy)]">Offline</button>
+            <button id="modeOnline" class="px-3 py-2 border rounded bg-white text-[color:var(--navy)]">Online</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1584697964191-0d3a6f86d6b8?auto=format&fit=crop&w=900&q=60" alt="kelas" class="w-full h-64 object-cover rounded-md shadow" />
+      </div>
+    </section>
+
+    <!-- Program -->
+    <section id="program" class="mt-12">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Program Pembelajaran</h3>
+      <p class="text-gray-600 mt-2">Empat jalur program kami dirancang bertahap untuk hasil maksimal.</p>
+
+      <div class="mt-6 grid md:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Spark</h4>
+          <p class="text-sm text-gray-600 mt-2">Program dasar untuk membangun pondasi konsep. Cocok untuk pemula dan remedial.</p>
+          <ul class="mt-3 text-sm text-gray-600 list-disc pl-4">
+            <li>Durasi: 8 pertemuan</li>
+            <li>Fokus: konsep dasar & latihan sederhana</li>
+            <li>Output: pemahaman dasar</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Grow</h4>
+          <p class="text-sm text-gray-600 mt-2">Mengembangkan keterampilan, penguatan soal-soal tipe ujian, dan manajemen waktu.</p>
+          <ul class="mt-3 text-sm text-gray-600 list-disc pl-4">
+            <li>Durasi: 12 pertemuan</li>
+            <li>Fokus: soal aplikasi & strategi belajar</li>
+            <li>Output: peningkatan kompetensi</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow border-2 border-[color:var(--orange)]">
+          <h4 class="font-semibold text-lg">Booster</h4>
+          <p class="text-sm text-gray-600 mt-2">Program intensif untuk persiapan ujian (tryout & pembahasan mendalam).</p>
+          <ul class="mt-3 text-sm text-gray-600 list-disc pl-4">
+            <li>Durasi: 16 pertemuan</li>
+            <li>Fokus: latihan intensif & simulasi ujian</li>
+            <li>Output: kesiapan ujian</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Mastery</h4>
+          <p class="text-sm text-gray-600 mt-2">Pendalaman materi untuk capaian maksimal — bimbingan personal dan evaluasi berkala.</p>
+          <ul class="mt-3 text-sm text-gray-600 list-disc pl-4">
+            <li>Durasi: fleksibel (sesuai kebutuhan)</li>
+            <li>Fokus: remedial & pengayaan</li>
+            <li>Output: penguasaan materi tingkat lanjut</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paket & Harga -->
+    <section id="paket" class="mt-12">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Paket & Harga (Reguler Offline)</h3>
+      <p class="text-gray-600 mt-2">Pilihan durasi: Bulanan, Semester (6 bulan), Tahunan (12 bulan). Harga simulasional — sesuaikan dengan kebijakan.</p>
+
+      <div class="mt-6 grid md:grid-cols-4 gap-6">
+        <!-- Reuse program cards with pricing table -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Spark</h4>
+          <p class="text-sm text-gray-600 mt-2">Program dasar</p>
+          <table class="w-full text-sm mt-3 text-gray-700">
+            <tr><td>Bulanan</td><td class="text-right">Rp 200.000</td></tr>
+            <tr><td>Semester</td><td class="text-right">Rp 1.100.000</td></tr>
+            <tr><td>Tahunan</td><td class="text-right">Rp 2.000.000</td></tr>
+          </table>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Grow</h4>
+          <p class="text-sm text-gray-600 mt-2">Pengembangan keterampilan</p>
+          <table class="w-full text-sm mt-3 text-gray-700">
+            <tr><td>Bulanan</td><td class="text-right">Rp 300.000</td></tr>
+            <tr><td>Semester</td><td class="text-right">Rp 1.600.000</td></tr>
+            <tr><td>Tahunan</td><td class="text-right">Rp 2.900.000</td></tr>
+          </table>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow border-2 border-[color:var(--orange)]">
+          <h4 class="font-semibold text-lg">Booster</h4>
+          <p class="text-sm text-gray-600 mt-2">Program intensif</p>
+          <table class="w-full text-sm mt-3 text-gray-700">
+            <tr><td>Bulanan</td><td class="text-right">Rp 450.000</td></tr>
+            <tr><td>Semester</td><td class="text-right">Rp 2.400.000</td></tr>
+            <tr><td>Tahunan</td><td class="text-right">Rp 4.400.000</td></tr>
+          </table>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold text-lg">Mastery</h4>
+          <p class="text-sm text-gray-600 mt-2">Pendalaman & personalisasi</p>
+          <table class="w-full text-sm mt-3 text-gray-700">
+            <tr><td>Bulanan</td><td class="text-right">Rp 600.000</td></tr>
+            <tr><td>Semester</td><td class="text-right">Rp 3.200.000</td></tr>
+            <tr><td>Tahunan</td><td class="text-right">Rp 6.000.000</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <p class="text-xs text-gray-500 mt-3">Catatan: harga bersifat ilustratif. Diskon referral dan paket keluarga dapat diterapkan.</p>
+    </section>
+
+    <!-- Jadwal contoh -->
+    <section id="jadwal" class="mt-12">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Contoh Jadwal Reguler (Offline)</h3>
+      <div class="mt-4 bg-white p-4 rounded shadow">
+        <table class="w-full text-sm">
+          <thead class="text-left text-xs text-gray-500">
+            <tr><th>Hari</th><th>Waktu</th><th>Program</th></tr>
+          </thead>
+          <tbody>
+            <tr class="border-t"><td>Senin</td><td>16:00 - 17:30</td><td>Spark / Grow (Kelas Grup)</td></tr>
+            <tr class="border-t"><td>Selasa</td><td>16:00 - 18:00</td><td>Booster (Intensif)</td></tr>
+            <tr class="border-t"><td>Rabu</td><td>17:00 - 18:30</td><td>Mastery (Personal)</td></tr>
+            <tr class="border-t"><td>Kamis</td><td>16:00 - 17:30</td><td>Grow (Grup)</td></tr>
+            <tr class="border-t"><td>Sabtu</td><td>09:00 - 12:00</td><td>Tryout & Remedial</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Sistem belajar -->
+    <section id="sistem" class="mt-12">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Sistem Pembelajaran</h3>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded shadow">
+          <h4 class="font-semibold">Offline (Kelas Fisik)</h4>
+          <p class="text-gray-600 mt-2">Pembelajaran tatap muka di ruang kelas dengan pengajar resmi. Materi disertai modul cetak dan latihan harian.</p>
+          <ul class="text-sm mt-3 list-disc pl-4 text-gray-600">
+            <li>Interaksi langsung dengan pengajar</li>
+            <li>Evaluasi berkala dan tryout</li>
+            <li>Fasilitas: modul cetak, mock test</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded shadow">
+          <h4 class="font-semibold">Online (Live & Rekaman)</h4>
+          <p class="text-gray-600 mt-2">Sesi live interaktif melalui platform video. Semua sesi terekam dan dapat diakses peserta kapan saja.</p>
+          <ul class="text-sm mt-3 list-disc pl-4 text-gray-600">
+            <li>Sesi live interaktif & Q&A</li>
+            <li>Akses rekaman dan materi digital</li>
+            <li>Latihan online dengan pembahasan</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="mt-12">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Testimoni</h3>
+      <div class="mt-4 grid md:grid-cols-3 gap-4">
+        <div class="bg-white p-4 rounded shadow text-sm">"Dukungan pengajar dan tryout rutin membuat nilai ujian anak saya meningkat signifikan." — Ibu Retno</div>
+        <div class="bg-white p-4 rounded shadow text-sm">"Metode pengajaran terstruktur dan profesional." — Fajar</div>
+        <div class="bg-white p-4 rounded shadow text-sm">"Fasilitas online memudahkan saya mengulang materi setelah kelas." — Intan</div>
+      </div>
+    </section>
+
+    <!-- Kontak & Form -->
+    <section id="kontak" class="mt-12 bg-white p-6 rounded shadow">
+      <h3 class="text-2xl font-semibold text-[color:var(--navy)]">Kontak & Pendaftaran</h3>
+      <p class="text-gray-600 mt-2">Isi formulir pendaftaran atau hubungi kami melalui WhatsApp untuk konsultasi gratis.</p>
+
+      <div class="mt-4 grid md:grid-cols-2 gap-4">
+        <form id="daftarForm" class="space-y-3">
+          <input type="text" id="nama" placeholder="Nama lengkap" class="w-full border p-2 rounded" required />
+          <input type="text" id="sekolah" placeholder="Sekolah / Kelas" class="w-full border p-2 rounded" />
+          <input type="tel" id="wa" placeholder="Nomor WhatsApp (contoh: 0812...)" class="w-full border p-2 rounded" required />
+          <select id="pilProgram" class="w-full border p-2 rounded">
+            <option value="spark">Spark</option>
+            <option value="grow">Grow</option>
+            <option value="booster">Booster</option>
+            <option value="mastery">Mastery</option>
+          </select>
+          <select id="durasi" class="w-full border p-2 rounded">
+            <option value="bulanan">Bulanan</option>
+            <option value="semester">Semester</option>
+            <option value="tahunan">Tahunan</option>
+          </select>
+          <div class="flex gap-2">
+            <button type="submit" class="bg-[color:var(--orange)] text-white px-4 py-2 rounded">Kirim Pendaftaran</button>
+            <button type="button" id="hubWa" class="border px-4 py-2 rounded">Hubungi via WhatsApp</button>
+          </div>
+        </form>
+
+        <div>
+          <h4 class="font-semibold">Informasi Kontak</h4>
+          <p class="text-sm text-gray-600 mt-2">Alamat: Jalan Contoh No.10, Kota — (placeholder)</p>
+          <p class="text-sm text-gray-600 mt-1">Email: kontak@pannacourse.id</p>
+          <p class="text-sm text-gray-600 mt-1">WhatsApp: 0812-3456-7890</p>
+
+          <div class="mt-4">
+            <h5 class="font-semibold">Kode Referral</h5>
+            <p class="text-sm text-gray-600 mt-1">Bagikan kode untuk mendapatkan diskon pendaftaran.</p>
+            <div class="mt-2 flex gap-2">
+              <input id="nameForRef" type="text" placeholder="Nama singkat" class="border p-2 rounded w-full" />
+              <button id="genRef" class="bg-[color:var(--navy)] text-white px-3 rounded">Buat</button>
+            </div>
+            <p id="refOut" class="mt-2 font-mono text-sm text-gray-700"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-12 text-center text-sm text-gray-500">© 2025 Panna Course — Semua hak cipta dilindungi.</footer>
+  </main>
+
+  <script>
+    // Mobile menu
+    document.getElementById('menuBtn').addEventListener('click', ()=>{
+      const nav = document.querySelector('nav');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    });
+
+    // Mode selection (visual only)
+    const offBtn = document.getElementById('modeOffline');
+    const onBtn = document.getElementById('modeOnline');
+    offBtn.addEventListener('click', ()=>{ offBtn.classList.add('bg-[color:var(--navy)]','text-white'); onBtn.classList.remove('bg-[color:var(--navy)]','text-white'); });
+    onBtn.addEventListener('click', ()=>{ onBtn.classList.add('bg-[color:var(--navy)]','text-white'); offBtn.classList.remove('bg-[color:var(--navy)]','text-white'); });
+
+    // Referral generator
+    function makeReferral(name){
+      const prefix = name.trim().split(' ')[0]?.slice(0,4).toUpperCase() || 'PC';
+      const rand = Math.random().toString(36).slice(2,6).toUpperCase();
+      return prefix + '-' + rand;
+    }
+    document.getElementById('genRef').addEventListener('click', ()=>{
+      const n = document.getElementById('nameForRef').value || '';
+      document.getElementById('refOut').textContent = 'Kode referral: ' + makeReferral(n) + ' — gunakan saat pendaftaran';
+    });
+
+    // Form handlers (mailto + whatsapp fallback)
+    document.getElementById('daftarForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const nama = document.getElementById('nama').value;
+      const sekolah = document.getElementById('sekolah').value;
+      const wa = document.getElementById('wa').value;
+      const prog = document.getElementById('pilProgram').value;
+      const dur = document.getElementById('durasi').value;
+
+      const subject = encodeURIComponent('Pendaftaran - ' + nama);
+      const body = encodeURIComponent('Nama: '+nama+'\nSekolah: '+sekolah+'\nWA: '+wa+'\nProgram: '+prog+'\nDurasi: '+dur);
+      window.location.href = 'mailto:kontak@pannacourse.id?subject='+subject+'&body='+body;
+    });
+
+    document.getElementById('hubWa').addEventListener('click', ()=>{
+      const wa = '081234567890'; // ubah sesuai nomor resmi (tanpa spasi)
+      const text = encodeURIComponent('Halo Panna Course, saya ingin konsultasi pendaftaran.');
+      window.open('https://wa.me/'+wa+'?text='+text, '_blank');
+    });
+  </script>
+</body>
+</html>
